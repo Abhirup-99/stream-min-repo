@@ -1,19 +1,15 @@
 import Head from "next/head";
 import Image from "next/image";
-import { Geist, Geist_Mono } from "next/font/google";
 import styles from "@/styles/Home.module.css";
+// import { useCreateChatClient } from 'stream-chat-react';
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export default function Home() {
+  // const client = useCreateChatClient({
+  //   apiKey: "abc",
+  //   tokenOrProvider: "your_token_here",
+  //   userData: { id: "your_user_id_here" },
+  // });
   return (
     <>
       <Head>
@@ -23,7 +19,7 @@ export default function Home() {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <div
-        className={`${styles.page} ${geistSans.variable} ${geistMono.variable}`}
+        className={`${styles.page}`}
       >
         <main className={styles.main}>
           <Image
