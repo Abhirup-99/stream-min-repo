@@ -1,15 +1,15 @@
 import Head from "next/head";
 import Image from "next/image";
 import styles from "@/styles/Home.module.css";
-// import { useCreateChatClient } from 'stream-chat-react';
+import { useCreateChatClient } from 'stream-chat-react';
 
 
 export default function Home() {
-  // const client = useCreateChatClient({
-  //   apiKey: "abc",
-  //   tokenOrProvider: "your_token_here",
-  //   userData: { id: "your_user_id_here" },
-  // });
+  const client = useCreateChatClient({
+    apiKey: "abc",
+    tokenOrProvider: "your_token_here",
+    userData: { id: "your_user_id_here" },
+  });
   return (
     <>
       <Head>
